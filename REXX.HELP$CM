@@ -37,6 +37,7 @@ The following instructions are supported (except for those marked with **):
    SIGNAL ON condition [NAME handler]
    SIGNAL OFF condition
    TRACE [VALUE] expression
+   UPPER name [name] ...
 
 The following built-in functions are provided:
    ABBREV(information, info [,length])
